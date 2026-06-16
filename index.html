@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yadav Vishvkarma Travels</title>
+
+  <script>
+    window.onload = function () {
+      const ua = navigator.userAgent || navigator.vendor || window.opera;
+
+      if (/android/i.test(ua)) {
+        window.location.replace(
+          "https://play.google.com/store/apps/details?id=com.maven.YadavVishvkarmaTravels"
+        );
+      } else if (/iPad|iPhone|iPod/.test(ua)) {
+        window.location.replace(
+          "https://apps.apple.com/us/app/yadav-vishvkarma-travels/id6743214603"
+        );
+      }
+    };
+  </script>
+</head>
+<body>
+  <h2>Yadav Vishvkarma Travels</h2>
+  <p>Redirecting...</p>
+
+  <p>
+    <a href="https://play.google.com/store/apps/details?id=com.maven.YadavVishvkarmaTravels">
+      Android Download
+    </a>
+  </p>
+
+  <p>
+    <a href="https://apps.apple.com/us/app/yadav-vishvkarma-travels/id6743214603">
+      iPhone Download
+    </a>
+  </p>
+</body>
+</html>
